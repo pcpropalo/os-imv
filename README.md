@@ -27,7 +27,7 @@ with light editing and file operations in the same window.
 ```shell
 curl -O https://raw.githubusercontent.com/pcpropalo/os-imv/main/os-imv.py
 chmod +x os-imv.py
-./os-imv.py /path/to/image-dir
+./os-imv.py
 ```
 > Other local-run examples:
 > - Open a folder:           `./os-imv.py ~/Pictures/2026`
