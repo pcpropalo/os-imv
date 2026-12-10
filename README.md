@@ -25,6 +25,7 @@ with light editing and file operations in the same window.
 
 #### Run
 ```shell
+cd /tmp
 curl -O https://raw.githubusercontent.com/pcpropalo/os-imv/main/os-imv.py
 chmod +x os-imv.py
 ./os-imv.py
