@@ -1,24 +1,17 @@
-## os-imv
+## os-imv.py — Image viewer
 
-os-imv is a GTK 3 image viewer in a single Python file — no install, run
-it as is. The current image sits beside a scrolling thumbnail gallery,
-with light editing and file operations in the same window.
+An image viewer with a convenient, fast, and expandable thumbnail gallery.
+It quickly opens folders with thousands of images; the thumbnail cache
+is built dynamically in RAM, without cluttering or overloading the disks.
+It displays 40+ graphic formats, provided the system has the corresponding libraries.
+There's nothing superfluous in the interface: control via the keyboard and
+context menu; mouse, touchpad, pinch, swiping, and drag&drop are supported.
+Basic file operations, including group operations (via an arbitrary selection
+of images in the thumbnail gallery). Built-in simple editing functions;
+conversion to other formats. Optimal auto-correction of contrast and levels
+for JPG and PNG is performed by the external `nconvert`, if installed.
 
 > Status **Alpha** (v26.12). Interfaces and CLI flags may change.
-
-#### Features
-
-- Inline editing: rotate, crop, one-click auto-correction through
-  `nconvert`, and save as another format — EXIF and ICC data carry over
-  where possible.
-- File operations from the gallery: select a range, then copy, move or
-  trash it; rename the current file — all without leaving the viewer.
-- Live folder: files added, removed or renamed elsewhere appear in the
-  gallery without a restart.
-- Slideshow with pause, a properties panel with EXIF details, and
-  full-screen viewing.
-- Touchscreen gestures: swipe through the folder, pinch to zoom,
-  double-tap for fullscreen.
 
 #### Demo
 ![screenshot](demo/os-imv.png)
